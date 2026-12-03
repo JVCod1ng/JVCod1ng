@@ -7,12 +7,11 @@
 ---
 
 ### 👨‍💻 Sobre mim
-Sou estudante do 2º ano (3º semestre) de **Análise e Desenvolvimento de Sistemas** na FATEC Ferraz de Vasconcelos. Tenho facilidade em aprender novas tecnologias, usar a lógica pra resolver problemas e gosto de me desafiar.
+Sou estudante do 3º ano (5º semestre) de **Análise e Desenvolvimento de Sistemas** na FATEC Ferraz de Vasconcelos. Tenho facilidade em aprender novas tecnologias, usar a lógica pra resolver problemas e gosto de me desafiar.
 
 - 🗣️ Formado em Inglês na Escola de Idiomas CNA (Nível Master).
 - 🎓 Técnico em Administração concluído na ETEC (SWOT, 5W2H e processos).
-- 🌐 Formação em Redes e Hardware pela Cisco Networking Academy.
-- 🥈 Medalhista Olímpico nas Olimpíadas de Matemática do Estado de SP.
+- 🌐 Certificado Cambridge University de Inglês - 190pts.
 
 ---
 
@@ -48,7 +47,7 @@ Sistema administrativo focado em Centros de Educação Infantil (CEIs). Modelado
 
 No meu tempo livre, eu sou:
 
-- 🏆 **Pro Player & Dono de Comunidade:** Sou jogador profissional de **Brawlhalla**. Administrador do gigante *Coliseu de Clãs*, uma das maiores Comunidades do jogo no Brasil. Também atuo como Streamer, Narrador e Editor de conteúdo.
+- 🏆 **Jogador Profissional & Dono de Comunidade:** Sou jogador profissional de **Brawlhalla**. Administrador do projeto *Coliseu de Clãs*, uma das maiores Comunidades do jogo no Brasil. Também atuo como Streamer, Narrador e Editor de conteúdo.
 - 🎸 **Músico Independente:** Sou compositor e produtor musical no projeto **The Banda**. Onde eu escrevo, produzo, faço a mixagem e lanço músicas totalmente autorais em Inglês. Gosto de misturar Indie Rock, R&B e Bedroom Pop. Fiquem de olho no meu álbum mais recente: *"A View From My Bed"*.
 
 🎧 *[Ouça no SoundCloud](https://soundcloud.com/the-banda-prod)*.
