@@ -10,7 +10,7 @@
 Sou estudante do 3º ano (5º semestre) de **Análise e Desenvolvimento de Sistemas** na FATEC Ferraz de Vasconcelos. Tenho facilidade em aprender novas tecnologias, usar a lógica pra resolver problemas e gosto de me desafiar.
 
 - 🗣️ Formado em Inglês na Escola de Idiomas CNA (Nível Master).
-- 🎓 Técnico em Administração concluído na ETEC (SWOT, 5W2H e processos).
+- 🎓 Técnico em Administração concluído em ETEC.
 - 🌐 Certificado Cambridge University de Inglês - 190pts.
 
 ---
@@ -39,15 +39,18 @@ Sou estudante do 3º ano (5º semestre) de **Análise e Desenvolvimento de Siste
 ### 🚀 Projetos em Destaque
 
 **👶 CEI Control**
-Sistema administrativo focado em Centros de Educação Infantil (CEIs). Modelado com diagramas UML, banco de dados bem estruturado e focado na gestão de ponta a ponta.
+Sistema administrativo focado em Centros de Educação Infantil (CEIs). Projeto Acadêmico
+
+**🎮 BPC - Brawlhalla Pro Career**
+Um jogo baseado em texto de simulação de carreiras, tendo como base o jogo Brawlhalla. O jogo conta com diversas funcionalidades e eventos na carreira. Projeto Pessoal
 
 ---
 
-### 🎮 Além do Terminal
+### 🎮 Outros
 
 No meu tempo livre, eu sou:
 
-- 🏆 **Jogador Profissional & Dono de Comunidade:** Sou jogador profissional de **Brawlhalla**. Administrador do projeto *Coliseu de Clãs*, uma das maiores Comunidades do jogo no Brasil. Também atuo como Streamer, Narrador e Editor de conteúdo.
+- 🏆 **Jogador Profissional & Dono de Comunidade:** Sou jogador profissional (ou tento ser) de **Brawlhalla**. Administrador do projeto *Coliseu de Clãs*, uma Comunidade Gigante do jogo no Brasil. Também atuo como Streamer, Narrador e Editor de conteúdo.
 - 🎸 **Músico Independente:** Sou compositor e produtor musical no projeto **The Banda**. Onde eu escrevo, produzo, faço a mixagem e lanço músicas totalmente autorais em Inglês. Gosto de misturar Indie Rock, R&B e Bedroom Pop. Fiquem de olho no meu álbum mais recente: *"A View From My Bed"*.
 
 🎧 *[Ouça no SoundCloud](https://soundcloud.com/the-banda-prod)*.
