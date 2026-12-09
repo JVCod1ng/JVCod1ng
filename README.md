@@ -39,11 +39,9 @@ Sou estudante do 3º ano (5º semestre) de **Análise e Desenvolvimento de Siste
 ### 🚀 Projetos em Destaque
 
 **👶 CEIControl**
-
 Sistema administrativo focado em Centros de Educação Infantil (CEIs). Projeto Acadêmico
 
 **🎮 BPC - Brawlhalla Pro Career**
-
 Um jogo baseado em texto de simulação de carreiras, tendo como base o jogo Brawlhalla. O jogo conta com diversas funcionalidades e eventos na carreira. Projeto Pessoal
 
 ---
